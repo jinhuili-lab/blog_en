@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://jinhuili-lab.github.io/blog_en/feed.xml" rel="self" type="application/atom+xml" /><link href="https://jinhuili-lab.github.io/blog_en/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-11T00:04:13-06:00</updated><id>https://jinhuili-lab.github.io/blog_en/feed.xml</id><title type="html">Jinhui Li — Notes</title><subtitle>Personal notes on bioinformatics, deep learning, and software.</subtitle><author><name>Jinhui Li</name></author><entry xml:lang="en"><title type="html">Hello, world</title><link href="https://jinhuili-lab.github.io/blog_en/2026/12/10/hello/" rel="alternate" type="text/html" title="Hello, world" /><published>2026-12-10T20:00:00-06:00</published><updated>2026-12-10T20:00:00-06:00</updated><id>https://jinhuili-lab.github.io/blog_en/2026/12/10/hello</id><content type="html" xml:base="https://jinhuili-lab.github.io/blog_en/2026/12/10/hello/"><![CDATA[<p>This is the first post on the English blog. The site is generated with
+<strong>Jekyll</strong> using the <strong>Minima</strong> theme, and deployed to GitHub Pages through
+GitHub Actions.</p>
+
+<p>Content lives as Markdown files under <code class="language-plaintext highlighter-rouge">_posts/</code>, named <code class="language-plaintext highlighter-rouge">YYYY-MM-DD-title.md</code>.
+Every write-up is a plain file in this repo — no third-party CMS, no local
+build step required once the pipeline is wired up.</p>
+
+<p>A few ground rules for the posts here:</p>
+
+<ul>
+  <li>One file per article, dated prefix.</li>
+  <li>Standard front matter: <code class="language-plaintext highlighter-rouge">title</code>, <code class="language-plaintext highlighter-rouge">date</code>, <code class="language-plaintext highlighter-rouge">categories</code>, <code class="language-plaintext highlighter-rouge">tags</code>, <code class="language-plaintext highlighter-rouge">description</code>.</li>
+  <li>Everything is static; the only moving part is the Actions build.</li>
+</ul>
+
+<p>If you can read this, the pipeline works.</p>]]></content><author><name>Jinhui Li</name></author><category term="notes" /><category term="meta" /><category term="jekyll" /><summary type="html"><![CDATA[First post — the English blog is up, built by GitHub Actions.]]></summary></entry></feed>
