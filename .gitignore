@@ -1,0 +1,8 @@
+# Ignore build artifacts and local config
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+bundle/
+vendor/bundle/
+.bundle/

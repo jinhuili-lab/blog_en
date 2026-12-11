@@ -1,0 +1,39 @@
+# Jekyll configuration — English blog (jinhuili-lab.github.io/blog_en)
+title: Jinhui Li — Notes
+email: ijinhui@outlook.com
+description: >-
+  Personal notes on bioinformatics, deep learning, and software.
+baseurl: "/blog_en"
+url: "https://jinhuili-lab.github.io"
+lang: en
+timezone: America/Chicago
+
+author: Jinhui Li
+
+# Theme: Minima (latest published stable = 2.5.2)
+theme: minima
+
+# Homepage: do not show post excerpts
+show_excerpts: false
+
+# Pagination / permalinks
+permalink: /:year/:month/:day/:title/
+
+# Minima settings
+minima:
+  skin: classic
+  date_format: "%b %-d, %Y"
+
+# Plugins bundled with minima 2.5.2 (seo-tag + feed)
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Excludes
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - README.md
