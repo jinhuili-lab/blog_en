@@ -19,6 +19,9 @@ show_excerpts: false
 # Pagination / permalinks
 permalink: /:year/:month/:day/:title/
 
+# Extra in-site nav pages (rendered between Home and Language)
+header_pages: []
+
 # Minima settings
 minima:
   skin: classic
